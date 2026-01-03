@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Chef Hat -->
+  <ellipse cx="50" cy="18" rx="25" ry="12" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <rect x="30" y="18" width="40" height="15" fill="#FFFFFF"/>
+  <ellipse cx="38" cy="12" rx="8" ry="8" fill="#FFFFFF"/>
+  <ellipse cx="50" cy="10" rx="8" ry="8" fill="#FFFFFF"/>
+  <ellipse cx="62" cy="12" rx="8" ry="8" fill="#FFFFFF"/>
+  
+  <!-- Rat Head -->
+  <ellipse cx="50" cy="55" rx="28" ry="25" fill="#8B7355"/>
+  
+  <!-- Inner Face -->
+  <ellipse cx="50" cy="58" rx="22" ry="20" fill="#A08060"/>
+  
+  <!-- Ears -->
+  <ellipse cx="25" cy="40" rx="12" ry="14" fill="#8B7355"/>
+  <ellipse cx="25" cy="40" rx="8" ry="10" fill="#FFB6C1"/>
+  <ellipse cx="75" cy="40" rx="12" ry="14" fill="#8B7355"/>
+  <ellipse cx="75" cy="40" rx="8" ry="10" fill="#FFB6C1"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="40" cy="50" rx="6" ry="7" fill="#FFFFFF"/>
+  <ellipse cx="60" cy="50" rx="6" ry="7" fill="#FFFFFF"/>
+  <circle cx="41" cy="51" r="4" fill="#2C1810"/>
+  <circle cx="61" cy="51" r="4" fill="#2C1810"/>
+  <circle cx="42" cy="49" r="1.5" fill="#FFFFFF"/>
+  <circle cx="62" cy="49" r="1.5" fill="#FFFFFF"/>
+  
+  <!-- Nose -->
+  <ellipse cx="50" cy="62" rx="5" ry="4" fill="#2C1810"/>
+  <ellipse cx="49" cy="61" rx="1.5" ry="1" fill="#4A3728"/>
+  
+  <!-- Whiskers -->
+  <line x1="30" y1="58" x2="15" y2="55" stroke="#2C1810" stroke-width="1"/>
+  <line x1="30" y1="62" x2="15" y2="62" stroke="#2C1810" stroke-width="1"/>
+  <line x1="30" y1="66" x2="15" y2="69" stroke="#2C1810" stroke-width="1"/>
+  <line x1="70" y1="58" x2="85" y2="55" stroke="#2C1810" stroke-width="1"/>
+  <line x1="70" y1="62" x2="85" y2="62" stroke="#2C1810" stroke-width="1"/>
+  <line x1="70" y1="66" x2="85" y2="69" stroke="#2C1810" stroke-width="1"/>
+  
+  <!-- Smile -->
+  <path d="M 42 70 Q 50 76 58 70" fill="none" stroke="#2C1810" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Chef Hat Band -->
+  <rect x="30" y="30" width="40" height="5" fill="#E74C3C"/>
+</svg>

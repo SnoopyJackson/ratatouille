@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratatouille - Recipe App</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="favicon.svg" alt="Ratatouille Logo" class="logo-icon">
+            <h1>Ratatouille</h1>
+        </div>
+        <p class="tagline">Anyone can cook!</p>
+    </header>
+
+    <main>
+        <section class="themes-section">
+            <h2>Choose a Theme</h2>
+            <div class="themes-container">
+                <button class="theme-btn" data-theme="french">
+                    <span class="theme-icon">🇫🇷</span>
+                    <span class="theme-name">French</span>
+                </button>
+                <button class="theme-btn" data-theme="italian">
+                    <span class="theme-icon">🇮🇹</span>
+                    <span class="theme-name">Italian</span>
+                </button>
+                <button class="theme-btn" data-theme="indian">
+                    <span class="theme-icon">🇮🇳</span>
+                    <span class="theme-name">Indian</span>
+                </button>
+                <button class="theme-btn" data-theme="batchcooking">
+                    <span class="theme-icon">📦</span>
+                    <span class="theme-name">Batch Cooking</span>
+                </button>
+                <button class="theme-btn" data-theme="healthy">
+                    <span class="theme-icon">🥗</span>
+                    <span class="theme-name">Healthy</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="recipes-section" id="recipes-section">
+            <h2 id="recipes-title">Select a theme to discover recipes</h2>
+            <div class="recipes-container" id="recipes-container">
+                <!-- Recipes will be loaded here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ by Ratatouille Team</p>
+    </footer>
+
+    <!-- Recipe detail modal -->
+    <div id="recipe-modal" class="modal hidden">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-content" role="dialog" aria-modal="true">
+            <button id="modal-close" class="modal-close">×</button>
+            <div id="modal-body">
+                <!-- Filled dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

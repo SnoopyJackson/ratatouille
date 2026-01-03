@@ -1,0 +1,154 @@
+{
+  "french": [
+    {
+      "id": 1,
+      "title": "Ratatouille",
+      "description": "A classic Provençal vegetable stew featuring eggplant, zucchini, tomatoes, and bell peppers.",
+      "emoji": "🍆",
+      "time": "60 min",
+      "difficulty": "medium",
+      "ingredients": [
+        "1 large eggplant, diced",
+        "2 zucchinis, sliced",
+        "1 red bell pepper, chopped",
+        "1 yellow bell pepper, chopped",
+        "4 ripe tomatoes, chopped (or 1 can crushed tomatoes)",
+        "1 onion, finely sliced",
+        "3 cloves garlic, minced",
+        "3 tbsp olive oil",
+        "Salt and pepper to taste",
+        "Fresh basil or thyme for garnish"
+      ],
+      "instructions": [
+        "Salt the diced eggplant and let sit 15 minutes, then pat dry.",
+        "Sauté onion and garlic in olive oil until soft.",
+        "Add bell peppers and cook 5 minutes, then add zucchini and eggplant.",
+        "Add tomatoes, reduce heat, cover and simmer 25-30 minutes until vegetables are tender.",
+        "Season with salt, pepper and fresh herbs. Serve warm."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Coq au Vin",
+      "description": "Chicken braised with wine, mushrooms, and garlic in a rich, flavorful sauce.",
+      "emoji": "🍗",
+      "time": "90 min",
+      "difficulty": "hard",
+      "ingredients": [
+        "1 whole chicken or 6 bone-in pieces",
+        "150g bacon or pancetta, diced",
+        "200g mushrooms, sliced",
+        "1 onion, chopped",
+        "2 carrots, sliced",
+        "2 cups red wine",
+        "2 cups chicken stock",
+        "2 tbsp tomato paste",
+        "2 cloves garlic, minced",
+        "Salt, pepper, thyme, and bay leaf"
+      ],
+      "instructions": [
+        "Brown bacon, remove and set aside.",
+        "Brown chicken pieces in the fat and set aside.",
+        "Sauté vegetables, add tomato paste, then return chicken and bacon to pan.",
+        "Pour in wine and stock, add herbs, cover and simmer 45-60 minutes until chicken is tender.",
+        "Add mushrooms in the last 15 minutes. Adjust seasoning and serve."
+      ]
+    }
+  ],
+  "italian": [
+    {
+      "id": 5,
+      "title": "Spaghetti Carbonara",
+      "description": "Creamy pasta with eggs, Pecorino Romano, guanciale, and black pepper.",
+      "emoji": "🍝",
+      "time": "25 min",
+      "difficulty": "medium",
+      "ingredients": [
+        "400g spaghetti",
+        "150g guanciale or pancetta, diced",
+        "3 large eggs",
+        "1 cup grated Pecorino Romano",
+        "Freshly ground black pepper",
+        "Salt for pasta water"
+      ],
+      "instructions": [
+        "Cook spaghetti in salted water until al dente.",
+        "Fry guanciale until crisp.",
+        "Whisk eggs and Pecorino together off-heat.",
+        "Drain pasta (reserve some cooking water), toss with guanciale and remove from heat.",
+        "Quickly add egg-cheese mixture and a splash of pasta water to form a creamy sauce. Serve immediately."
+      ]
+    }
+  ],
+  "indian": [
+    {
+      "id": 9,
+      "title": "Butter Chicken",
+      "description": "Tender chicken in a creamy, spiced tomato sauce with butter and cream.",
+      "emoji": "🍛",
+      "time": "50 min",
+      "difficulty": "medium",
+      "ingredients": [
+        "500g boneless chicken, cubed",
+        "2 tbsp butter",
+        "1 onion, finely chopped",
+        "2 cloves garlic, minced",
+        "1 tbsp ginger paste",
+        "400g canned tomatoes or pureed tomatoes",
+        "1/2 cup cream",
+        "1 tbsp garam masala",
+        "Salt and sugar to taste",
+        "Fresh coriander to garnish"
+      ],
+      "instructions": [
+        "Sauté onion, garlic and ginger in butter until soft.",
+        "Add spices and tomatoes, simmer 10 minutes.",
+        "Add chicken and cook until done, then stir in cream and simmer 5 minutes.",
+        "Garnish with coriander and serve with rice or naan."
+      ]
+    }
+  ],
+  "batchcooking": [
+    {
+      "id": 13,
+      "title": "Meal Prep Bowls",
+      "description": "Balanced grain bowls with protein, vegetables, and sauce for the week.",
+      "emoji": "🥗",
+      "time": "60 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "2 cups cooked grains (rice, quinoa)",
+        "400g roasted protein (chicken, tofu, chickpeas)",
+        "Assorted roasted vegetables",
+        "Dressing or sauce of choice",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "Portion grains, protein and vegetables into containers.",
+        "Store dressing separately and assemble before eating."
+      ]
+    }
+  ],
+  "healthy": [
+    {
+      "id": 17,
+      "title": "Quinoa Buddha Bowl",
+      "description": "Nutrient-packed bowl with quinoa, roasted vegetables, and tahini dressing.",
+      "emoji": "🥬",
+      "time": "35 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "1 cup quinoa",
+        "Assorted roasted vegetables",
+        "1/4 cup tahini",
+        "Lemon juice",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "Cook quinoa according to package instructions.",
+        "Roast vegetables until tender.",
+        "Mix tahini with lemon juice and water to make dressing and assemble the bowl."
+      ]
+    }
+  ]
+}
