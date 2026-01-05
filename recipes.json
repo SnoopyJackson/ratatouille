@@ -1,153 +1,646 @@
 {
-  "french": [
+    "french": [
     {
-      "id": 1,
+      "id": 11,
       "title": "Ratatouille",
-      "description": "A classic Provençal vegetable stew featuring eggplant, zucchini, tomatoes, and bell peppers.",
+      "description": "Classic Provençal vegetable stew with eggplant, zucchini, and tomatoes.",
       "emoji": "🍆",
-      "time": "60 min",
+      "time": "45 min",
       "difficulty": "medium",
       "ingredients": [
-        "1 large eggplant, diced",
-        "2 zucchinis, sliced",
+        "1 eggplant, diced",
+        "1 zucchini, sliced",
         "1 red bell pepper, chopped",
-        "1 yellow bell pepper, chopped",
-        "4 ripe tomatoes, chopped (or 1 can crushed tomatoes)",
-        "1 onion, finely sliced",
-        "3 cloves garlic, minced",
+        "1 onion, chopped",
+        "2 cloves garlic, minced",
+        "3 tomatoes, chopped",
         "3 tbsp olive oil",
-        "Salt and pepper to taste",
-        "Fresh basil or thyme for garnish"
+        "1 tsp dried thyme",
+        "Salt and pepper to taste"
       ],
       "instructions": [
-        "Salt the diced eggplant and let sit 15 minutes, then pat dry.",
-        "Sauté onion and garlic in olive oil until soft.",
-        "Add bell peppers and cook 5 minutes, then add zucchini and eggplant.",
-        "Add tomatoes, reduce heat, cover and simmer 25-30 minutes until vegetables are tender.",
-        "Season with salt, pepper and fresh herbs. Serve warm."
+        "Heat olive oil and sauté onion and garlic until soft.",
+        "Add eggplant and cook for 5 minutes.",
+        "Add zucchini and bell pepper, cook another 5 minutes.",
+        "Add tomatoes, thyme, salt, and pepper.",
+        "Simmer uncovered for 20–25 minutes until tender.",
+        "Serve warm as a main or side dish."
       ]
     },
     {
-      "id": 2,
-      "title": "Coq au Vin",
-      "description": "Chicken braised with wine, mushrooms, and garlic in a rich, flavorful sauce.",
-      "emoji": "🍗",
-      "time": "90 min",
-      "difficulty": "hard",
+      "id": 12,
+      "title": "Potatoes au Gratin",
+      "description": "Creamy baked potatoes layered with cheese and garlic.",
+      "emoji": "🥔",
+      "time": "60 min",
+      "difficulty": "medium",
       "ingredients": [
-        "1 whole chicken or 6 bone-in pieces",
-        "150g bacon or pancetta, diced",
-        "200g mushrooms, sliced",
-        "1 onion, chopped",
-        "2 carrots, sliced",
-        "2 cups red wine",
-        "2 cups chicken stock",
-        "2 tbsp tomato paste",
+        "1 kg potatoes, thinly sliced",
+        "2 cups fresh cream",
         "2 cloves garlic, minced",
-        "Salt, pepper, thyme, and bay leaf"
+        "1 cup grated Gruyère or Emmental cheese",
+        "2 tbsp butter",
+        "Salt, pepper, and nutmeg"
       ],
       "instructions": [
-        "Brown bacon, remove and set aside.",
-        "Brown chicken pieces in the fat and set aside.",
-        "Sauté vegetables, add tomato paste, then return chicken and bacon to pan.",
-        "Pour in wine and stock, add herbs, cover and simmer 45-60 minutes until chicken is tender.",
-        "Add mushrooms in the last 15 minutes. Adjust seasoning and serve."
+        "Preheat oven to 180°C (350°F).",
+        "Butter a baking dish and rub with garlic.",
+        "Layer potatoes, seasoning each layer.",
+        "Pour cream over potatoes and sprinkle cheese on top.",
+        "Dot with butter and bake for 50–60 minutes until golden.",
+        "Rest 10 minutes before serving."
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Croque Monsieur",
+      "description": "Classic French grilled ham and cheese sandwich with béchamel.",
+      "emoji": "🥪",
+      "time": "20 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "8 slices white bread",
+        "4 slices ham",
+        "1 cup grated Gruyère cheese",
+        "2 tbsp butter",
+        "1 cup béchamel sauce"
+      ],
+      "instructions": [
+        "Spread béchamel on bread slices.",
+        "Add ham and cheese, then close sandwiches.",
+        "Butter outside of bread.",
+        "Grill or bake until golden and cheese melts.",
+        "Serve hot."
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Crêpes",
+      "description": "Thin French pancakes served sweet or savory.",
+      "emoji": "🥞",
+      "time": "20 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "1 cup all-purpose flour",
+        "2 eggs",
+        "1 1/4 cups milk",
+        "2 tbsp melted butter",
+        "Pinch of salt",
+        "1 tsp sugar (optional)"
+      ],
+      "instructions": [
+        "Whisk flour, eggs, milk, butter, salt, and sugar into a smooth batter.",
+        "Heat a lightly buttered pan.",
+        "Pour a thin layer of batter and cook until edges lift.",
+        "Flip and cook briefly.",
+        "Serve with desired fillings."
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Rôti de Veau",
+      "description": "Traditional French roast veal, tender and aromatic, often served with pan juices.",
+      "emoji": "🍖",
+      "time": "75 min",
+      "difficulty": "medium",
+      "ingredients": [
+        "1 kg veal roast",
+        "3 tbsp olive oil or butter",
+        "2 cloves garlic, crushed",
+        "2 sprigs fresh thyme or rosemary",
+        "1 onion, sliced",
+        "Salt and pepper to taste",
+        "1 cup white wine or veal stock"
+      ],
+      "instructions": [
+        "Preheat oven to 180°C (350°F).",
+        "Season veal generously with salt and pepper.",
+        "Heat oil or butter in a roasting pan and brown the veal on all sides.",
+        "Add garlic, herbs, and onion around the meat.",
+        "Pour in white wine or stock.",
+        "Roast uncovered for about 60–75 minutes, basting occasionally.",
+        "Rest meat for 10 minutes before slicing and serving with pan juices."
       ]
     }
   ],
-  "italian": [
+"italian": [
     {
-      "id": 5,
-      "title": "Spaghetti Carbonara",
-      "description": "Creamy pasta with eggs, Pecorino Romano, guanciale, and black pepper.",
+      "id": 6,
+      "title": "Pizza Margherita",
+      "description": "Classic Italian pizza with tomato sauce, fresh mozzarella, and basil.",
+      "emoji": "🍕",
+      "time": "30 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "Pizza dough",
+        "1/2 cup tomato sauce",
+        "200g fresh mozzarella, sliced",
+        "Fresh basil leaves",
+        "2 tbsp olive oil",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Preheat oven to the highest temperature (250°C / 480°F).",
+        "Roll out the pizza dough on a baking tray or pizza stone.",
+        "Spread tomato sauce evenly and season with salt.",
+        "Add mozzarella slices and drizzle with olive oil.",
+        "Bake for 10–12 minutes until crust is golden.",
+        "Garnish with fresh basil and serve hot."
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Spaghetti Bolognese",
+      "description": "Hearty pasta dish with a slow-cooked beef and tomato sauce.",
       "emoji": "🍝",
-      "time": "25 min",
+      "time": "45 min",
       "difficulty": "medium",
       "ingredients": [
         "400g spaghetti",
-        "150g guanciale or pancetta, diced",
-        "3 large eggs",
-        "1 cup grated Pecorino Romano",
-        "Freshly ground black pepper",
-        "Salt for pasta water"
+        "300g minced beef",
+        "1 onion, finely chopped",
+        "2 cloves garlic, minced",
+        "400g canned tomatoes",
+        "2 tbsp olive oil",
+        "1 tsp dried oregano",
+        "Salt and pepper to taste",
+        "Grated Parmesan cheese"
       ],
       "instructions": [
-        "Cook spaghetti in salted water until al dente.",
-        "Fry guanciale until crisp.",
-        "Whisk eggs and Pecorino together off-heat.",
-        "Drain pasta (reserve some cooking water), toss with guanciale and remove from heat.",
-        "Quickly add egg-cheese mixture and a splash of pasta water to form a creamy sauce. Serve immediately."
+        "Cook spaghetti according to package instructions.",
+        "Heat olive oil, sauté onion and garlic until soft.",
+        "Add minced beef and cook until browned.",
+        "Add tomatoes, oregano, salt, and pepper.",
+        "Simmer sauce for 20–25 minutes.",
+        "Serve sauce over spaghetti and top with Parmesan."
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Risotto",
+      "description": "Creamy Italian rice dish cooked slowly with broth and Parmesan.",
+      "emoji": "🍚",
+      "time": "40 min",
+      "difficulty": "medium",
+      "ingredients": [
+        "1 cup Arborio rice",
+        "4 cups vegetable or chicken broth (warm)",
+        "1 small onion, finely chopped",
+        "2 tbsp butter",
+        "2 tbsp olive oil",
+        "1/2 cup grated Parmesan cheese",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "Heat olive oil and butter, sauté onion until translucent.",
+        "Add rice and toast for 1 minute.",
+        "Add warm broth one ladle at a time, stirring constantly.",
+        "Continue until rice is creamy and cooked.",
+        "Stir in Parmesan, season with salt and pepper.",
+        "Serve immediately."
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Tiramisu",
+      "description": "Classic no-bake dessert with coffee-soaked ladyfingers and mascarpone cream.",
+      "emoji": "🍰",
+      "time": "30 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "250g mascarpone cheese",
+        "3 eggs",
+        "1/2 cup sugar",
+        "200g ladyfinger biscuits",
+        "1 cup strong coffee (cooled)",
+        "Cocoa powder for dusting"
+      ],
+      "instructions": [
+        "Separate egg yolks and whites.",
+        "Whisk yolks with sugar until pale, then mix in mascarpone.",
+        "Beat egg whites until stiff and fold into mascarpone mixture.",
+        "Dip ladyfingers quickly into coffee and layer in a dish.",
+        "Spread cream mixture over layers and repeat.",
+        "Dust with cocoa powder and chill before serving."
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Panna Cotta",
+      "description": "Silky smooth Italian dessert made with cream and vanilla.",
+      "emoji": "🍮",
+      "time": "20 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "2 cups fresh cream",
+        "1/4 cup sugar",
+        "1 tsp vanilla extract",
+        "2 tsp gelatin powder",
+        "3 tbsp cold water"
+      ],
+      "instructions": [
+        "Bloom gelatin in cold water for 5 minutes.",
+        "Heat cream, sugar, and vanilla until warm (do not boil).",
+        "Add gelatin and stir until dissolved.",
+        "Pour into molds and cool to room temperature.",
+        "Refrigerate for at least 4 hours until set.",
+        "Unmold and serve chilled."
       ]
     }
   ],
-  "indian": [
+   "indian": [
     {
-      "id": 9,
+      "id": 1,
       "title": "Butter Chicken",
-      "description": "Tender chicken in a creamy, spiced tomato sauce with butter and cream.",
+      "description": "Tender chicken in a rich, creamy tomato-based gravy with butter and aromatic spices.",
       "emoji": "🍛",
       "time": "50 min",
       "difficulty": "medium",
       "ingredients": [
-        "500g boneless chicken, cubed",
+        "500g chicken (boneless or bone-in)",
+        "1/2 cup yogurt",
+        "1 tbsp ginger-garlic paste",
+        "1 tsp red chili powder",
+        "1/2 tsp turmeric",
+        "1 tsp garam masala",
         "2 tbsp butter",
+        "1 tbsp oil",
         "1 onion, finely chopped",
-        "2 cloves garlic, minced",
-        "1 tbsp ginger paste",
-        "400g canned tomatoes or pureed tomatoes",
-        "1/2 cup cream",
-        "1 tbsp garam masala",
-        "Salt and sugar to taste",
-        "Fresh coriander to garnish"
+        "2 cups tomato puree",
+        "1/2 cup fresh cream",
+        "1 tsp sugar (optional)",
+        "Kasuri methi",
+        "Salt to taste"
       ],
       "instructions": [
-        "Sauté onion, garlic and ginger in butter until soft.",
-        "Add spices and tomatoes, simmer 10 minutes.",
-        "Add chicken and cook until done, then stir in cream and simmer 5 minutes.",
-        "Garnish with coriander and serve with rice or naan."
+        "Marinate chicken with yogurt, ginger-garlic paste, chili powder, turmeric, garam masala, lemon juice, and salt for at least 1 hour.",
+        "Grill or pan-fry the chicken until lightly charred and set aside.",
+        "Heat butter and oil, sauté onions until golden.",
+        "Add tomato puree and spices, cook until oil separates.",
+        "Add chicken and simmer for 10 minutes.",
+        "Stir in cream, sugar, and crushed kasuri methi.",
+        "Serve hot with naan or rice."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Chicken Korma",
+      "description": "A mild and creamy chicken curry made with yogurt, cashews, and aromatic spices.",
+      "emoji": "🍗",
+      "time": "45 min",
+      "difficulty": "medium",
+      "ingredients": [
+        "500g chicken",
+        "3 tbsp oil or ghee",
+        "2 onions, thinly sliced",
+        "1/4 cup cashew paste",
+        "1/2 cup yogurt (whisked)",
+        "1 tbsp ginger-garlic paste",
+        "1 tsp coriander powder",
+        "1/2 tsp turmeric",
+        "1 tsp garam masala",
+        "2 green cardamoms",
+        "1 small cinnamon stick",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Fry onions until deep golden, remove half and grind into a paste.",
+        "In the same pan, add whole spices and ginger-garlic paste.",
+        "Add chicken and sauté until sealed.",
+        "Lower heat and add yogurt slowly while stirring.",
+        "Add onion paste, cashew paste, spices, and salt.",
+        "Cover and cook until chicken is tender and gravy thick.",
+        "Sprinkle garam masala and serve."
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Naan Fromage",
+      "description": "Soft naan stuffed with creamy Vache qui rit cheese, made using pizza dough.",
+      "emoji": "🧀",
+      "time": "25 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "Pizza dough",
+        "Vache qui rit cheese triangles",
+        "Butter (melted)",
+        "Garlic (optional, minced)",
+        "Fresh coriander or parsley",
+        "Salt"
+      ],
+      "instructions": [
+        "Divide pizza dough into small balls.",
+        "Flatten each ball and place cheese in the center.",
+        "Seal and gently roll into naan shape.",
+        "Cook on a hot pan until bubbles form, flip and cook the other side.",
+        "Brush with butter, garlic, and salt.",
+        "Garnish with herbs and serve warm."
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Moong Dal",
+      "description": "Light and comforting yellow lentil curry with simple tempering.",
+      "emoji": "🌱",
+      "time": "30 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "1 cup yellow moong dal",
+        "3 cups water",
+        "1/2 tsp turmeric",
+        "Salt to taste",
+        "2 tbsp ghee",
+        "1 tsp cumin seeds",
+        "2 garlic cloves, chopped",
+        "1 dried red chili",
+        "Pinch of asafoetida (hing)",
+        "1 onion (optional)"
+      ],
+      "instructions": [
+        "Wash dal and pressure cook with water, turmeric, and salt until soft.",
+        "Heat ghee and add cumin seeds, red chili, garlic, and onion.",
+        "Add hing and sauté briefly.",
+        "Pour tempering over cooked dal and simmer for 5 minutes.",
+        "Serve hot with rice or roti."
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Lemon Rice",
+      "description": "South Indian style rice flavored with lemon juice, peanuts, and spices.",
+      "emoji": "🍋",
+      "time": "25 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "2 cups cooked rice (cooled)",
+        "2 tbsp oil",
+        "1 tsp mustard seeds",
+        "1 tsp urad dal",
+        "1 tsp chana dal",
+        "8–10 peanuts",
+        "2 green chilies, slit",
+        "8–10 curry leaves",
+        "1/2 tsp turmeric",
+        "Salt to taste",
+        "Juice of 1–2 lemons"
+      ],
+      "instructions": [
+        "Heat oil and add mustard seeds until they splutter.",
+        "Add urad dal, chana dal, and peanuts; fry until golden.",
+        "Add green chilies, curry leaves, turmeric, and salt.",
+        "Add rice and mix gently.",
+        "Turn off heat and add lemon juice.",
+        "Mix well and serve."
       ]
     }
   ],
-  "batchcooking": [
+   "batch_cooking": [
     {
-      "id": 13,
-      "title": "Meal Prep Bowls",
-      "description": "Balanced grain bowls with protein, vegetables, and sauce for the week.",
-      "emoji": "🥗",
-      "time": "60 min",
+      "id": 21,
+      "title": "Carbonara (French Style)",
+      "description": "Creamy pasta carbonara made the French way with cream, bacon, and cheese.",
+      "emoji": "🍝",
+      "time": "30 min",
       "difficulty": "easy",
       "ingredients": [
-        "2 cups cooked grains (rice, quinoa)",
-        "400g roasted protein (chicken, tofu, chickpeas)",
-        "Assorted roasted vegetables",
-        "Dressing or sauce of choice",
+        "400g pasta (spaghetti or penne)",
+        "200g bacon lardons",
+        "1 cup fresh cream",
+        "2 egg yolks",
+        "1 cup grated Emmental or Parmesan",
+        "2 cloves garlic, minced",
+        "Black pepper"
+      ],
+      "instructions": [
+        "Cook pasta according to package instructions.",
+        "Fry bacon with garlic until golden.",
+        "Lower heat and add cream, simmer gently.",
+        "Mix in egg yolks and cheese off the heat.",
+        "Combine with pasta and season with pepper.",
+        "Cool and portion for batch storage."
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Chili Con Carne",
+      "description": "Hearty beef and bean chili perfect for freezing and reheating.",
+      "emoji": "🌶️",
+      "time": "60 min",
+      "difficulty": "medium",
+      "ingredients": [
+        "500g minced beef",
+        "1 onion, chopped",
+        "2 cloves garlic, minced",
+        "1 red bell pepper, chopped",
+        "400g canned kidney beans",
+        "400g canned chopped tomatoes",
+        "2 tbsp olive oil",
+        "1 tbsp chili powder",
+        "1 tsp cumin",
         "Salt and pepper to taste"
       ],
       "instructions": [
-        "Portion grains, protein and vegetables into containers.",
-        "Store dressing separately and assemble before eating."
+        "Heat oil and sauté onion, garlic, and bell pepper.",
+        "Add minced beef and cook until browned.",
+        "Add spices, tomatoes, and beans.",
+        "Simmer for 40–45 minutes, stirring occasionally.",
+        "Cool completely before portioning."
       ]
-    }
-  ],
-  "healthy": [
+    },
     {
-      "id": 17,
-      "title": "Quinoa Buddha Bowl",
-      "description": "Nutrient-packed bowl with quinoa, roasted vegetables, and tahini dressing.",
-      "emoji": "🥬",
-      "time": "35 min",
+      "id": 23,
+      "title": "Tomato Mozzarella Tart",
+      "description": "Savory baked tart with tomatoes, mozzarella, and herbs.",
+      "emoji": "🥧",
+      "time": "40 min",
       "difficulty": "easy",
       "ingredients": [
-        "1 cup quinoa",
-        "Assorted roasted vegetables",
-        "1/4 cup tahini",
-        "Lemon juice",
+        "1 shortcrust pastry",
+        "3 tomatoes, sliced",
+        "200g mozzarella, sliced",
+        "2 eggs",
+        "1/2 cup cream",
+        "1 tsp dried oregano",
         "Salt and pepper"
       ],
       "instructions": [
-        "Cook quinoa according to package instructions.",
-        "Roast vegetables until tender.",
-        "Mix tahini with lemon juice and water to make dressing and assemble the bowl."
+        "Preheat oven to 180°C (350°F).",
+        "Line tart pan with pastry.",
+        "Arrange tomatoes and mozzarella on base.",
+        "Whisk eggs, cream, seasoning, and pour over.",
+        "Bake for 30–35 minutes until set.",
+        "Cool and slice for storage."
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Chicken Curry",
+      "description": "Flavorful chicken curry ideal for meal prep and freezing.",
+      "emoji": "🍛",
+      "time": "45 min",
+      "difficulty": "medium",
+      "ingredients": [
+        "600g chicken thighs or breast",
+        "1 onion, chopped",
+        "2 cloves garlic, minced",
+        "1 tbsp ginger paste",
+        "2 tbsp curry powder",
+        "400ml coconut milk",
+        "2 tbsp oil",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Heat oil and sauté onion, garlic, and ginger.",
+        "Add chicken and brown lightly.",
+        "Stir in curry powder and salt.",
+        "Add coconut milk and simmer 30 minutes.",
+        "Cool and portion for freezing."
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Sweet Potato Cottage Pie",
+      "description": "Comforting cottage pie topped with creamy mashed sweet potatoes.",
+      "emoji": "🍠",
+      "time": "60 min",
+      "difficulty": "medium",
+      "ingredients": [
+        "500g minced beef or turkey",
+        "1 onion, chopped",
+        "2 carrots, diced",
+        "2 cloves garlic, minced",
+        "500g sweet potatoes, peeled and cubed",
+        "2 tbsp olive oil",
+        "1/2 cup beef stock",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "Boil sweet potatoes until tender and mash.",
+        "Sauté onion, garlic, and carrots in oil.",
+        "Add minced meat and cook until browned.",
+        "Add stock, season, and simmer 15 minutes.",
+        "Transfer to dish, top with mash.",
+        "Bake at 180°C (350°F) for 25 minutes.",
+        "Cool before portioning."
+      ]
+    }
+  ],
+    "healthy": [
+    {
+      "id": 16,
+      "title": "Pumpkin Soup",
+      "description": "Smooth and comforting pumpkin soup made with simple, wholesome ingredients.",
+      "emoji": "🎃",
+      "time": "35 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "500g pumpkin, peeled and cubed",
+        "1 onion, chopped",
+        "2 cloves garlic, minced",
+        "1 tbsp olive oil",
+        "3 cups vegetable broth",
+        "1/2 tsp nutmeg",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "Heat olive oil in a pot and sauté onion and garlic until soft.",
+        "Add pumpkin cubes and cook for 5 minutes.",
+        "Pour in vegetable broth and simmer for 20 minutes until pumpkin is tender.",
+        "Blend until smooth.",
+        "Season with nutmeg, salt, and pepper.",
+        "Serve warm."
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Sticky Honey Lemon Chicken",
+      "description": "Healthy pan-seared chicken glazed with honey, lemon, and garlic.",
+      "emoji": "🍯",
+      "time": "30 min",
+      "difficulty": "medium",
+      "ingredients": [
+        "400g chicken breast",
+        "1 tbsp olive oil",
+        "2 tbsp honey",
+        "Juice of 1 lemon",
+        "2 cloves garlic, minced",
+        "1 tsp soy sauce (low sodium)",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "Season chicken with salt and pepper.",
+        "Heat olive oil in a pan and cook chicken until golden and cooked through.",
+        "Mix honey, lemon juice, garlic, and soy sauce.",
+        "Pour sauce into pan and simmer until sticky.",
+        "Coat chicken evenly and serve."
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Chicken & Egg Rice Bowl",
+      "description": "Balanced protein-rich rice bowl with chicken, egg, and vegetables.",
+      "emoji": "🍚",
+      "time": "25 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "1 cup cooked brown or white rice",
+        "150g cooked chicken breast, sliced",
+        "1 egg",
+        "1 tsp olive oil",
+        "Mixed vegetables (carrot, broccoli, spinach)",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "Heat olive oil and sauté vegetables until tender.",
+        "Add chicken slices and warm through.",
+        "Fry or boil egg as preferred.",
+        "Assemble rice in a bowl, top with chicken, vegetables, and egg.",
+        "Season lightly and serve."
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Healthy Pancakes",
+      "description": "Fluffy pancakes made with oats and banana, no refined sugar.",
+      "emoji": "🥞",
+      "time": "20 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "1 cup rolled oats (blended into flour)",
+        "1 ripe banana",
+        "2 eggs",
+        "1/2 tsp baking powder",
+        "1/2 tsp cinnamon",
+        "Oil for cooking"
+      ],
+      "instructions": [
+        "Blend oats into flour.",
+        "Mash banana and mix with eggs.",
+        "Add oat flour, baking powder, and cinnamon.",
+        "Heat lightly oiled pan and pour batter.",
+        "Cook until bubbles form, flip and cook through.",
+        "Serve warm."
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Strawberry Banana Smoothie",
+      "description": "Refreshing and nutritious smoothie made with fresh fruit.",
+      "emoji": "🍓",
+      "time": "5 min",
+      "difficulty": "easy",
+      "ingredients": [
+        "1 banana",
+        "1 cup strawberries",
+        "1 cup milk or plant-based milk",
+        "1/2 cup yogurt (optional)",
+        "1 tsp honey (optional)"
+      ],
+      "instructions": [
+        "Add all ingredients to a blender.",
+        "Blend until smooth and creamy.",
+        "Taste and adjust sweetness if needed.",
+        "Serve immediately."
       ]
     }
   ]
